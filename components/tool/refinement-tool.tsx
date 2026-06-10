@@ -75,14 +75,14 @@ export function RefinementTool({ compact = false }: { compact?: boolean }) {
     <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} className="rounded-lg border bg-card/95 p-4 shadow-soft">
       <div className="grid gap-4 lg:grid-cols-[1fr_1fr_280px]">
         <div className="grid gap-3">
-          <div className="flex items-center justify-between">
+          <div className="flex min-h-10 items-center justify-between">
             <label className="text-sm font-semibold">Input text</label>
             <span className="text-xs text-muted-foreground">{words} words</span>
           </div>
           <Textarea value={input} onChange={(event) => setInput(event.target.value)} className={compact ? "min-h-[220px]" : "min-h-[340px]"} />
         </div>
         <div className="grid gap-3">
-          <div className="flex items-center justify-between">
+          <div className="flex min-h-10 items-center justify-between">
             <label className="text-sm font-semibold">Refined output</label>
             <div className="flex gap-1">
               <Button variant="ghost" size="icon" aria-label="Copy output" onClick={copyOutput} disabled={!output}>
