@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 216 40% 98%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  --primary: 224 92% 58%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 173 62% 42%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 214 32% 91%;
+  --muted-foreground: 215 18% 38%;
+  --accent: 264 82% 64%;
+  --accent-foreground: 0 0% 100%;
+  --border: 214 31% 86%;
+  --input: 214 31% 86%;
+  --ring: 224 92% 58%;
+}
+
+.dark {
+  --background: 220 38% 8%;
+  --foreground: 210 40% 98%;
+  --card: 220 31% 13%;
+  --card-foreground: 210 40% 98%;
+  --primary: 215 100% 62%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 174 72% 41%;
+  --secondary-foreground: 0 0% 100%;
+  --muted: 218 24% 20%;
+  --muted-foreground: 215 20% 74%;
+  --accent: 263 88% 68%;
+  --accent-foreground: 0 0% 100%;
+  --border: 218 22% 24%;
+  --input: 218 22% 24%;
+  --ring: 215 100% 62%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  min-height: 100vh;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.page-shell {
+  background:
+    radial-gradient(circle at 18% 8%, rgba(37, 99, 235, 0.22), transparent 26rem),
+    radial-gradient(circle at 82% 10%, rgba(20, 184, 166, 0.16), transparent 24rem),
+    linear-gradient(180deg, rgba(15, 23, 42, 0.98) 0%, rgba(17, 24, 39, 0.92) 38%, hsl(var(--background)) 38%);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
